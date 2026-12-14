@@ -1,0 +1,27 @@
+{
+  "name": "mask-pii",
+  "version": "0.1.0",
+  "description": "Mask emails, phone numbers, Aadhaar, PAN, UPI IDs and card numbers in logs and objects before they leave your server",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "bin": {
+    "mask-pii": "./bin/mask-pii.js"
+  },
+  "files": ["src", "bin", "index.d.ts"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["pii", "privacy", "redact", "mask", "logging", "aadhaar", "pan", "dpdp", "gdpr"],
+  "author": "Om Tayal",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
